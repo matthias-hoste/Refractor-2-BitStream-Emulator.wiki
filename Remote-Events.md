@@ -7,3 +7,5 @@ Top id: 6 - Network Events
 1 - DataBlock
 2 - ClientLoadComplete
 3 - ClientSendDatabaseComplete
+
+Side note: I suck at making wiki's, don't judge me
