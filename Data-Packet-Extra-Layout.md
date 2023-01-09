@@ -14,8 +14,10 @@ In BF2 only 3 stream managers exist(PlayerActionManager, GameEventManager and Gh
 		byte numEvents;
 		5bits unknown;
 		bool unknown;
-		List<[GameEvent](https://github.com/matthias-hoste/Refractor-2-BitStream-Emulator/wiki/GameEvent)> gameEvents;
+		List<GameEvent> gameEvents;
 	}
+
+[GameEvent](https://github.com/matthias-hoste/Refractor-2-BitStream-Emulator/wiki/GameEvent)
 
 
 	Packet GhostManager{
